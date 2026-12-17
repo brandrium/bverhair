@@ -120,8 +120,7 @@ figcaption{margin-top:10px;font-size:13px;color:var(--ink2)}
 .ds .intro{margin:12px 0 0;font-size:15px;line-height:1.7;color:var(--char)}
 .ds .tags{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .ds .tags li{font-size:13px;border:1px solid var(--line);padding:3px 10px;border-radius:99px;color:var(--char)}
-.ds .rvn{margin:12px 0 18px;font-size:13px;color:var(--ink2)}
-.ds-src{margin:40px 0 0;font-size:13px;color:var(--ink2)}
+.ds .tags+.more{margin-top:18px}
 .book-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center;background:var(--paper);border:1px solid var(--line);padding:clamp(28px,4vw,56px)}
 .book-panel p{margin:0;font-size:clamp(18px,1.6vw,22px);font-weight:300;letter-spacing:-.03em}
 .book-panel p + p{margin-top:8px;font-size:15px;color:var(--ink2);letter-spacing:-.01em;font-weight:400}
@@ -543,34 +542,10 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "매장은 어디에 있나요?",
+     "name": "매장 위치가 궁금해요.",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "경기 평택시 청북읍 안청로 332 3층 301호입니다. 청북 홈플러스 익스프레스가 있는 건물 3층, 봉봉소아과 옆에 있습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "몇 시부터 몇 시까지 하나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "매일 09:30에 문을 열고 19:30에 닫습니다. 예약은 09:30부터 19:20까지 잡을 수 있습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "주말에도 하나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "네이버 플레이스 기준으로 월요일부터 일요일까지 같은 시간(09:30~19:30)에 엽니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "내비게이션에는 어떤 주소를 넣나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "도로명 주소 경기 평택시 청북읍 안청로 332로 찾으시면 됩니다. 지번 주소는 평택시 청북읍 옥길리 1162-1입니다."
+      "text": "경기 평택시 청북읍 안청로 332 3층 301호입니다. 청북 홈플러스 익스프레스 건물 3층, 봉봉소아과 옆에 있습니다."
      }
     },
     {
@@ -578,7 +553,15 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
      "name": "차를 가지고 가도 되나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네. 건물 주차장에 차를 세우실 수 있습니다. 매장은 같은 건물 3층입니다."
+      "text": "네, 건물 주차장에 주차하시면 됩니다. 매장은 같은 건물 3층입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "영업시간이 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "매일 09:30부터 19:30까지 문을 열고, 마지막 예약은 19:20입니다."
      }
     },
     {
@@ -586,63 +569,31 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
      "name": "예약은 어떻게 하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네이버 예약에서 디자이너와 날짜, 시간을 고르시면 됩니다. 전화(0507-1387-4303)로도 예약과 문의를 받습니다."
+      "text": "네이버 예약에서 디자이너와 시간을 골라 예약하시면 됩니다. 전화(0507-1387-4303)로도 예약을 받습니다."
      }
     },
     {
      "@type": "Question",
-     "name": "전화번호가 0507로 시작하는데 맞나요?",
+     "name": "디자이너를 골라서 예약할 수 있나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네. 0507-1387-4303은 네이버 플레이스 안심번호로, 매장으로 연결됩니다."
+      "text": "네, 황하나 원장, 주아 점장, 보미 디자이너 가운데 원하시는 분을 골라 예약하실 수 있습니다."
      }
     },
     {
      "@type": "Question",
-     "name": "디자이너를 지정할 수 있나요?",
+     "name": "남자 머리도 하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네. 황하나 원장, 주아 점장, 보미 디자이너 가운데 원하는 분을 골라 네이버 예약을 하실 수 있습니다."
+      "text": "네, 댄디컷, 남자리프컷, 리프펌, 가르마펌, 다운펌, 아이롱펌을 합니다."
      }
     },
     {
      "@type": "Question",
-     "name": "레이어드컷은 어느 디자이너가 하나요?",
+     "name": "곱슬이 심한데 매직도 하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "주아 점장이 네이버 예약에 ‘레이어드컷 최강자’로 소개되어 있습니다. 리프컷, 리프펌, 빌드펌(CS컬펌)도 주아 점장이 내세우는 시술입니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "곱슬머리가 고민이에요.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "보미 디자이너가 ‘엔젤링 매직의 신’으로 소개되어 있습니다. 곱슬을 차분하게 펴면서 뿌리 볼륨을 살리는 볼륨매직도 메뉴에 있습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "많이 상한 머리도 맡길 수 있나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "황하나 원장이 ‘극손상모 회생전문가’로 소개되어 있습니다. 상한 모발을 관리하는 클리닉도 따로 받으실 수 있습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "여성 시술은 어떤 것이 있나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "레이어드컷, 숏컷, 리프컷, 볼륨매직, 빌드펌, C컬펌, 레이어드펌이 있습니다. 시술마다 설명은 위 시술 메뉴에 적어 두었습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "남성 커트와 펌도 하나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "네. 댄디컷, 남자리프컷, 리프펌, 가르마펌, 다운펌, 아이롱펌을 합니다."
+      "text": "네, 볼륨매직을 합니다. 곱슬과 부스스함은 차분하게 펴고 뿌리 볼륨은 살려 드립니다."
      }
     },
     {
@@ -650,55 +601,23 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
      "name": "흰머리 염색도 하나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네. 새치염색을 하고, 동물성 원료를 쓰지 않은 비건염색도 고르실 수 있습니다."
+      "text": "네, 새치염색을 합니다. 동물성 원료 없는 비건염색도 고르실 수 있습니다."
      }
     },
     {
      "@type": "Question",
-     "name": "두피나 탈모 관리도 받을 수 있나요?",
+     "name": "두피 관리도 받을 수 있나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "네. 두피케어와 탈모케어 메뉴가 있고, 매장 안에 두피 관리 기기를 둔 자리가 따로 있습니다."
+      "text": "네, 두피케어와 탈모케어를 합니다. 매장 안에 두피 케어석이 따로 있습니다."
      }
     },
     {
      "@type": "Question",
-     "name": "가격은 어디서 볼 수 있나요?",
+     "name": "가격은 어떻게 되나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "시술별 가격은 네이버 플레이스에서 확인하실 수 있고, 전화(0507-1387-4303)로 물어보셔도 됩니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "후기에는 어떤 시술이 많이 나오나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "네이버 플레이스 방문자 리뷰(2026년 12월 15일 기준)에서는 리프컷이 91건으로 가장 많고, 리프펌 77건, 레이어드컷 44건 순입니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "블로그 후기도 있나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "네이버 블로그 리뷰가 51건 있습니다(2026년 12월 15일 기준). 네이버 플레이스 리뷰 탭에서 함께 보실 수 있습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "인스타그램 이름이 ‘브에르헤어 청북점’인데 같은 곳인가요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "네. 인스타그램 표시 이름은 ‘bver:브에르헤어 청북점’이고, 네이버 플레이스에 연결된 같은 매장 계정입니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "스타일 사진은 어디서 더 볼 수 있나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "인스타그램 @bverhair___0824에 매장에서 시술한 스타일 사진이 올라옵니다."
+      "text": "네이버 플레이스에서 확인하실 수 있고, 전화로 문의하셔도 안내해 드립니다."
      }
     }
    ]
@@ -722,26 +641,27 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
 <div class="txt">
 <h1><span class="en">BVER HAIR · Pyeongtaek</span>평택 청북 미용실 브에르헤어 청북안중점</h1>
 <p class="big"><span class="ln"><span style="--i:0">오래 머물고 싶은</span></span><span class="ln"><span style="--i:1">헤어 공간</span></span></p>
-<p class="sub">머리 결과 얼굴선, 매일 손질에 쓰는 시간까지 듣고 나서 스타일을 정합니다.</p>
-<div class="cta"><a class="btn" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">네이버 예약</a><a class="more" href="#collection">룩북 보기</a></div>
+<p class="sub">청북 홈플러스 익스프레스 건물 3층, 브에르헤어입니다. 얼굴형과 머릿결을 먼저 보고, 집에서도 손질하기 쉬운 스타일로 맞춰 드립니다.</p>
+<div class="cta"><a class="btn" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">네이버 예약하기</a><a class="more" href="#collection">룩북 보기</a></div>
 <p class="info"><span>매일 09:30–19:30</span><span>안청로 332 3층 301호</span><span>주차 가능</span></p>
 </div>
 <figure><img src="img/look-w1-1122.webp" srcset="img/look-w1-480.webp 480w, img/look-w1-960.webp 960w, img/look-w1-1122.webp 1122w" sizes="(max-width: 899px) 100vw, 55vw" width="1122" height="1402" alt="검은 긴 머리에 층을 낸 여성 헤어스타일, 옆모습" fetchpriority="high"></figure>
 </section>
 <section class="about" id="about">
 <div class="wrap">
-<div class="head rv"><span class="en">About</span><div><h2>머리를 만지기 전에<br>먼저 살피는 것</h2><p>평택 청북·안중 미용실, 브에르헤어 청북안중점을 소개합니다.</p></div></div>
+<div class="head rv"><span class="en">About</span><div><h2>자르기 전에,<br>이야기부터</h2></div></div>
 <div class="grid">
 <div class="pics rv"><figure class="main"><img src="img/salon-1440.webp" srcset="img/salon-480.webp 480w, img/salon-960.webp 960w, img/salon-1440.webp 1440w, img/salon-1440.webp 1440w" sizes="(max-width: 899px) 88vw, 52vw" width="1440" height="1080" alt="창가를 따라 의자와 거울이 놓인 브에르헤어 매장 안" loading="lazy" decoding="async"></figure>
-<figure class="sub-img"><img src="img/care-1440.webp" srcset="img/care-480.webp 480w, img/care-960.webp 960w, img/care-1440.webp 1440w, img/care-1440.webp 1440w" sizes="(max-width: 899px) 52vw, 27vw" width="1440" height="1080" alt="흰색 샴푸 의자와 두피 관리 기기가 놓인 자리" loading="lazy" decoding="async"><figcaption>두피케어를 받는 자리</figcaption></figure></div>
+<figure class="sub-img"><img src="img/care-1440.webp" srcset="img/care-480.webp 480w, img/care-960.webp 960w, img/care-1440.webp 1440w, img/care-1440.webp 1440w" sizes="(max-width: 899px) 52vw, 27vw" width="1440" height="1080" alt="흰색 샴푸 의자와 두피 관리 기기가 놓인 자리" loading="lazy" decoding="async"><figcaption>두피 케어석</figcaption></figure></div>
 <div class="copy rv" style="--d:.12s">
-<p class="lead">평택 청북읍 안청로, 청북 홈플러스 익스프레스가 있는 건물 3층의 미용실입니다. 가위를 들기 전에 얼굴형과 두상, 머리 결, 평소 손질 방식부터 살핍니다.</p>
-<p>레이어드컷 하나도 숱과 결에 따라 층을 내는 높이가 달라지고, 펌은 컬이 놓이는 자리에 따라 인상이 바뀝니다. 그래서 길이와 볼륨, 컬 위치를 손님과 함께 정합니다.</p>
-<p>시술을 마친 뒤에는 집에서 드라이만으로도 모양이 잡히는지 함께 봅니다. 여성 커트·펌부터 남성 댄디컷·리프펌, 새치염색과 두피케어까지 한곳에서 받으실 수 있습니다.</p>
+<p class="lead">머리를 하러 오시면 먼저 이야기를 나눕니다. 얼굴형과 두상, 머릿결, 평소 손질하시는 방법을 듣고 나서 길이와 볼륨을 정합니다.</p>
+<p>같은 레이어드컷이라도 숱과 결에 따라 층의 높이가 달라지고, 펌은 컬이 놓이는 자리에 따라 인상이 바뀝니다. 그래서 저희는 시술 전에 길이와 볼륨, 컬 위치를 손님과 함께 맞춥니다.</p>
+<p>시술이 끝나면 집에서 드라이만 해도 모양이 잡히는지까지 봐 드립니다. 여성·남성 커트와 펌, 염색, 두피케어를 한곳에서 받으실 수 있습니다.</p>
+<p>원하시는 스타일 사진이 있다면 가져와 주세요. 상담할 때 큰 도움이 됩니다.</p>
 <ul class="pts">
-<li><b>1:1 맞춤 디자인</b><span>얼굴형·두상·결을 보고 고르는 길이와 모양</span></li>
-<li><b>섬세한 헤어 컨설팅</b><span>시술 전에 길이·볼륨·컬 위치를 함께 상의</span></li>
-<li><b>컬러·두피 케어</b><span>비건염색과 새치염색, 클리닉, 두피·탈모케어</span></li>
+<li><b>1:1 맞춤 디자인</b><span>얼굴형과 머릿결에 맞춘 길이와 모양</span></li>
+<li><b>섬세한 헤어 컨설팅</b><span>원하시는 스타일을 시술 전에 함께 정합니다</span></li>
+<li><b>컬러·두피 케어</b><span>비건염색, 새치염색, 클리닉, 두피·탈모케어</span></li>
 </ul>
 </div>
 </div>
@@ -749,22 +669,22 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
 </section>
 <section id="designer">
 <div class="wrap">
-<div class="head rv"><span class="en">Designer</span><div><h2>함께하는 디자이너</h2><p>디자이너마다 자신 있는 시술이 다릅니다. 고민에 맞는 분을 골라 네이버에서 바로 예약하세요.</p></div></div>
+<div class="head rv"><span class="en">Designer</span><div><h2>함께하는 디자이너</h2><p>원하시는 디자이너를 골라 바로 예약하실 수 있습니다.</p></div></div>
 <ul class="ds"><li class="rv" style="--d:0.0s"><figure><img src="img/ds-hana-744.webp" srcset="img/ds-hana-480.webp 480w, img/ds-hana-744.webp 744w" sizes="(max-width: 899px) 34vw, 220px" width="744" height="992" alt="황하나 원장 프로필 사진" loading="lazy" decoding="async"></figure>
-<div><p class="tt">극손상모 회생전문가</p><h3>황하나<small>원장</small></h3><p class="intro">많이 상한 머리(극손상모)를 되살리는 시술을 내세우는 원장입니다. 염색과 펌을 받은 뒤 다시 찾아오는 손님이 많다고 소개합니다. 예약은 네이버와 전화 모두 받습니다.</p>
-<ul class="tags"><li>댄디컷</li><li>레이어드컷</li><li>블론드</li><li>새치염색</li><li>가르마펌</li></ul><p class="rvn">네이버 디자이너 리뷰 62건</p>
+<div><p class="tt">극손상모 회생전문가</p><h3>황하나<small>원장</small></h3><p class="intro">펌과 염색으로 많이 상한 머리, 포기하기 전에 먼저 보여 주세요. 다시 찾아 주시는 손님이 많은 이유입니다.</p>
+<ul class="tags"><li>댄디컷</li><li>레이어드컷</li><li>블론드</li><li>새치염색</li><li>가르마펌</li></ul>
 <a class="more" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">황하나 원장 예약하기</a></div></li><li class="rv" style="--d:0.1s"><figure><img src="img/ds-jua-1060.webp" srcset="img/ds-jua-480.webp 480w, img/ds-jua-960.webp 960w, img/ds-jua-1060.webp 1060w" sizes="(max-width: 899px) 34vw, 220px" width="1060" height="1413" alt="주아 점장 프로필 사진" loading="lazy" decoding="async"></figure>
-<div><p class="tt">레이어드컷 최강자</p><h3>주아<small>점장</small></h3><p class="intro">허쉬컷과 퍼스널염색, 빌드펌·애즈펌·시스루펌·아이롱펌을 전문으로 합니다. 집에서는 손질이 쉽고 마무리는 꼼꼼한 스타일을 추구하며, 같은 펌과 컬러라도 작은 차이가 완성도를 가른다고 말합니다.</p>
-<ul class="tags"><li>리프컷</li><li>레이어드컷</li><li>리프펌</li><li>빌드펌(CS컬펌)</li></ul><p class="rvn">네이버 디자이너 리뷰 145건</p>
+<div><p class="tt">레이어드컷 최강자</p><h3>주아<small>점장</small></h3><p class="intro">리프컷·허쉬컷·빌드펌이 주력이고, 애즈펌·시스루펌·아이롱펌과 퍼스널염색도 합니다. 집에서는 손질이 쉽게, 마무리는 꼼꼼하게.</p>
+<ul class="tags"><li>리프컷</li><li>레이어드컷</li><li>리프펌</li><li>빌드펌(CS컬펌)</li></ul>
 <a class="more" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">주아 점장 예약하기</a></div></li><li class="rv" style="--d:0.2s"><figure><img src="img/ds-bomi-1000.webp" srcset="img/ds-bomi-480.webp 480w, img/ds-bomi-960.webp 960w, img/ds-bomi-1000.webp 1000w" sizes="(max-width: 899px) 34vw, 220px" width="1000" height="1333" alt="보미 디자이너 프로필 사진" loading="lazy" decoding="async"></figure>
-<div><p class="tt">엔젤링 매직의 신</p><h3>보미<small>디자이너</small></h3><p class="intro">머리 위로 윤기 띠(엔젤링)가 생기도록 차분하게 펴는 매직을 내세웁니다. 곱슬 때문에 고민이라면 부담 없이 예약해 주세요.</p>
-<ul class="tags"><li>브라운</li></ul><p class="rvn">네이버 디자이너 리뷰 32건</p>
-<a class="more" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">보미 디자이너 예약하기</a></div></li></ul><p class="ds-src">디자이너 소개와 리뷰 수 출처: 네이버 예약 디자이너 페이지(2026년 12월 15일 확인).</p>
+<div><p class="tt">엔젤링 매직의 신</p><h3>보미<small>디자이너</small></h3><p class="intro">곱슬 때문에 아침마다 고생하셨다면 맡겨 주세요. 윤기 있고 차분하게 펴 드립니다.</p>
+<ul class="tags"><li>브라운</li></ul>
+<a class="more" href="https://m.place.naver.com/hairshop/2057084473/stylist" target="_blank" rel="noopener">보미 디자이너 예약하기</a></div></li></ul>
 </div>
 </section>
 <section id="collection">
 <div class="wrap">
-<div class="head rv"><span class="en">Collection</span><div><h2>매장에서 완성한 스타일</h2><p>매장이 네이버 플레이스와 인스타그램에 올린 사진입니다.</p></div></div>
+<div class="head rv"><span class="en">Collection</span><div><h2>저희가 완성한 스타일</h2><p>더 많은 스타일은 인스타그램에서 보실 수 있습니다.</p></div></div>
 <div class="tabs" role="group" aria-label="룩북 나누기"><button type="button" data-k="all" aria-pressed="true">All</button><button type="button" data-k="w" aria-pressed="false">Women</button><button type="button" data-k="m" aria-pressed="false">Men</button></div>
 <ul class="look all"><li data-k="m" class="big" style="--i:0"><div class="ph"><img src="img/look-m1-1086.webp" srcset="img/look-m1-480.webp 480w, img/look-m1-960.webp 960w, img/look-m1-1086.webp 1086w" sizes="(max-width: 639px) 100vw, (max-width: 899px) 66vw, 50vw" width="1086" height="1448" alt="볼륨 있게 컬을 넣은 남성 헤어스타일, 옆모습" loading="lazy" decoding="async"></div>
 <p class="cap"><span class="en">Men</span><span>남성</span></p></li><li data-k="w" style="--i:1"><div class="ph"><img src="img/look-w1-1122.webp" srcset="img/look-w1-480.webp 480w, img/look-w1-960.webp 960w, img/look-w1-1122.webp 1122w" sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, 25vw" width="1122" height="1402" alt="검은 긴 머리에 층을 낸 여성 헤어스타일, 옆모습" loading="lazy" decoding="async"></div>
@@ -773,37 +693,37 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
 <p class="cap"><span class="en">Men</span><span>남성</span></p></li><li data-k="w" style="--i:4"><div class="ph"><img src="img/look-w3-720.webp" srcset="img/look-w3-480.webp 480w, img/look-w3-720.webp 720w" sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, 25vw" width="720" height="720" alt="끝을 안으로 말아 층을 낸 갈색 긴 머리, 뒷모습" loading="lazy" decoding="async"></div>
 <p class="cap"><span class="en">Women</span><span>여성</span></p></li><li data-k="w" style="--i:5"><div class="ph"><img src="img/look-w4-720.webp" srcset="img/look-w4-480.webp 480w, img/look-w4-720.webp 720w" sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, 25vw" width="720" height="960" alt="밝은 갈색 긴 생머리와 앞머리, 정면" loading="lazy" decoding="async"></div>
 <p class="cap"><span class="en">Women</span><span>여성</span></p></li><li data-k="m" style="--i:6"><div class="ph"><img src="img/look-m3-720.webp" srcset="img/look-m3-480.webp 480w, img/look-m3-720.webp 720w" sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, 25vw" width="720" height="846" alt="앞머리를 내린 검은 머리 남성 헤어스타일, 옆모습" loading="lazy" decoding="async"></div>
-<p class="cap"><span class="en">Men</span><span>남성</span></p></li><li class="ig" style="--i:7"><a href="https://www.instagram.com/bverhair___0824/" target="_blank" rel="noopener"><b>Instagram</b><span>@bverhair___0824</span><em>인스타그램에서 계속 보기</em></a></li></ul>
+<p class="cap"><span class="en">Men</span><span>남성</span></p></li><li class="ig" style="--i:7"><a href="https://www.instagram.com/bverhair___0824/" target="_blank" rel="noopener"><b>Instagram</b><span>@bverhair___0824</span><em>인스타그램에서 더 보기</em></a></li></ul>
 </div>
 </section>
 <section class="price" id="price">
 <div class="wrap">
-<div class="head rv"><span class="en">Price</span><div><h2>커트·펌·염색 메뉴</h2><p>가격은 네이버 플레이스에서 확인해 주세요.</p></div></div>
-<div class="cols"><div class="rv" style="--d:0.0s"><h3><span class="en">Women</span><span>여성 커트·펌</span></h3><ul><li><div><b>레이어드컷</b><small>길이에 층을 내어 가볍고 움직임 있게 만드는 커트. 숱이 많거나 머리가 무거워 보일 때 잘 맞습니다.</small></div></li><li><div><b>숏컷</b><small>턱선 근처나 그보다 짧게 자르는 커트. 두상과 목선을 보고 길이를 정합니다.</small></div></li><li><div><b>리프컷</b><small>앞머리와 옆머리가 나뭇잎처럼 가볍게 흐르도록 다듬는 커트.</small></div></li><li><div><b>볼륨매직</b><small>곱슬이나 부스스한 머리를 차분하게 펴면서 뿌리 쪽 볼륨은 살리는 매직.</small></div></li><li><div><b>빌드펌</b><small>C컬과 S컬을 함께 넣어 자연스러운 웨이브를 만드는 펌. 네이버 예약에는 CS컬펌으로도 적혀 있습니다.</small></div></li><li><div><b>C컬펌</b><small>머리끝을 C자 모양으로 안쪽으로 말아 단정하게 마무리하는 펌. 단발과 중단발에 많이 합니다.</small></div></li><li><div><b>레이어드펌</b><small>층을 낸 머리에 컬을 더해 층이 더 살아 보이게 하는 펌.</small></div></li></ul></div><div class="rv" style="--d:0.1s"><h3><span class="en">Men</span><span>남성 커트·펌</span></h3><ul><li><div><b>댄디컷</b><small>앞머리를 자연스럽게 내리고 옆과 뒤를 깔끔하게 정리하는 남성 커트.</small></div></li><li><div><b>남자리프컷</b><small>앞머리와 옆머리를 나뭇잎처럼 흐르게 다듬어 부드러운 인상을 주는 남성 커트.</small></div></li><li><div><b>리프펌</b><small>리프컷의 앞머리와 옆머리에 컬을 넣어 흐름을 살리는 펌.</small></div></li><li><div><b>가르마펌</b><small>가르마를 타서 앞머리를 양옆으로 넘기고 뿌리 볼륨을 주는 펌.</small></div></li><li><div><b>다운펌</b><small>옆머리와 뒷머리가 뜨지 않도록 차분하게 눌러 주는 펌.</small></div></li><li><div><b>아이롱펌</b><small>열을 쓰는 기구(아이롱)로 컬을 만들어 짧은 머리에도 또렷한 컬을 넣는 펌.</small></div></li></ul></div><div class="rv" style="--d:0.2s"><h3><span class="en">Color & Care</span><span>컬러·두피</span></h3><ul><li><div><b>비건염색</b><small>동물성 원료를 쓰지 않은 염모제로 하는 염색.</small></div></li><li><div><b>새치염색</b><small>흰머리를 가려 머리색을 고르게 맞추는 염색.</small></div></li><li><div><b>클리닉</b><small>펌과 염색으로 상한 모발에 영양을 채워 손상을 관리하는 시술.</small></div></li><li><div><b>두피케어</b><small>두피를 깨끗이 하고 상태에 맞춰 관리하는 케어.</small></div></li><li><div><b>탈모케어</b><small>머리카락이 가늘어지거나 빠지는 고민이 있을 때 두피와 모발을 함께 관리하는 케어.</small></div></li></ul></div></div>
-<p class="note">비어 있는 예약 시간은 네이버 예약 화면에서 바로 확인할 수 있습니다.</p>
+<div class="head rv"><span class="en">Price</span><div><h2>시술 메뉴</h2><p>가격은 네이버 플레이스에서 확인하실 수 있습니다.</p></div></div>
+<div class="cols"><div class="rv" style="--d:0.0s"><h3><span class="en">Women</span><span>여성 커트·펌</span></h3><ul><li><div><b>레이어드컷</b><small>숱이 많아 무거워 보이는 머리를 가볍고 생기 있게.</small></div></li><li><div><b>숏컷</b><small>두상과 목선에 맞춰 짧고 산뜻하게.</small></div></li><li><div><b>리프컷</b><small>앞머리와 옆머리가 얼굴선을 따라 부드럽게 흐르도록.</small></div></li><li><div><b>볼륨매직</b><small>곱슬과 부스스함은 차분하게, 뿌리 볼륨은 살려서.</small></div></li><li><div><b>빌드펌</b><small>C컬과 S컬을 섞은 자연스러운 웨이브를 원하시는 분께.</small></div></li><li><div><b>C컬펌</b><small>단발·중단발 끝을 안쪽으로 단정하게 말아 드립니다.</small></div></li><li><div><b>레이어드펌</b><small>층 낸 머리에 컬을 더해 움직임을 살려 드립니다.</small></div></li></ul></div><div class="rv" style="--d:0.1s"><h3><span class="en">Men</span><span>남성 커트·펌</span></h3><ul><li><div><b>댄디컷</b><small>앞머리는 자연스럽게, 옆과 뒤는 깔끔하게.</small></div></li><li><div><b>남자리프컷</b><small>앞머리와 옆머리를 흐르듯 다듬어 부드러운 인상으로.</small></div></li><li><div><b>리프펌</b><small>리프컷의 흐름을 컬로 한 번 더 살려 드립니다.</small></div></li><li><div><b>가르마펌</b><small>가르마를 살려 앞머리를 넘기고 뿌리 볼륨을 세워 드립니다.</small></div></li><li><div><b>다운펌</b><small>옆머리와 뒷머리가 뜨는 게 고민이신 분께.</small></div></li><li><div><b>아이롱펌</b><small>짧은 머리에도 또렷한 컬을 원하시는 분께.</small></div></li></ul></div><div class="rv" style="--d:0.2s"><h3><span class="en">Color & Care</span><span>컬러·두피</span></h3><ul><li><div><b>비건염색</b><small>동물성 원료 없는 염색약을 원하시는 분께.</small></div></li><li><div><b>새치염색</b><small>흰머리를 자연스럽게 가리고 머리색은 고르게.</small></div></li><li><div><b>클리닉</b><small>펌·염색으로 상한 모발을 관리하고 싶으신 분께.</small></div></li><li><div><b>두피케어</b><small>두피를 깨끗하고 편안하게 관리하고 싶으신 분께.</small></div></li><li><div><b>탈모케어</b><small>머리카락이 가늘어지거나 빠지는 게 신경 쓰이시는 분께.</small></div></li></ul></div></div>
+<p class="note">비어 있는 시간은 네이버 예약에서 바로 보실 수 있습니다.</p>
 <a class="more" href="https://m.place.naver.com/hairshop/2057084473/home" target="_blank" rel="noopener">네이버 플레이스에서 가격 보기</a>
 </div>
 </section>
 
 <section id="review">
 <div class="wrap">
-<div class="head rv"><span class="en">Review</span><div><h2>리뷰로 보는 인기 시술</h2></div></div>
+<div class="head rv"><span class="en">Review</span><div><h2>손님들이 많이 찾는 시술</h2></div></div>
 <div class="rv-grid">
-<div class="rv"><p class="rv-num"><span class="cnt" aria-hidden="true">246</span><span class="sr">246</span><small>방문자 리뷰 246건, 블로그 리뷰 51건(네이버)</small></p></div>
-<div class="rv" style="--d:.12s"><ul class="bars"><li>리프컷<i style="--w:100%;--i:0"></i><span>91건</span></li><li>리프펌<i style="--w:85%;--i:1"></i><span>77건</span></li><li>레이어드컷<i style="--w:48%;--i:2"></i><span>44건</span></li><li>반묶음<i style="--w:36%;--i:3"></i><span>33건</span></li><li>댄디컷<i style="--w:26%;--i:4"></i><span>24건</span></li><li>빌드펌(CS컬펌)<i style="--w:22%;--i:5"></i><span>20건</span></li><li>C컬펌<i style="--w:16%;--i:6"></i><span>15건</span></li><li>애쉬브라운<i style="--w:16%;--i:7"></i><span>15건</span></li></ul>
-<p class="rv-src">리뷰에 가장 많이 적힌 시술은 리프컷(91건)이고, 리프펌(77건)과 레이어드컷(44건)이 뒤를 잇습니다. 숫자는 네이버 플레이스가 방문자 리뷰에서 모은 시술 이름 횟수입니다(2026년 12월 15일 기준).</p>
+<div class="rv"><p class="rv-num"><span class="cnt" aria-hidden="true">246</span><span class="sr">246</span><small>네이버 방문자 리뷰 · 블로그 리뷰 51건</small></p></div>
+<div class="rv" style="--d:.12s"><ul class="bars"><li>리프컷<i style="--w:100%;--i:0"></i><span>91건</span></li><li>리프펌<i style="--w:85%;--i:1"></i><span>77건</span></li><li>레이어드컷<i style="--w:48%;--i:2"></i><span>44건</span></li><li>반묶음<i style="--w:36%;--i:3"></i><span>33건</span></li><li>댄디컷<i style="--w:26%;--i:4"></i><span>24건</span></li></ul>
+<p class="rv-src">리뷰에 가장 많이 남겨 주신 시술은 리프컷, 리프펌, 레이어드컷입니다.</p>
 <a class="more" href="https://m.place.naver.com/hairshop/2057084473/review/visitor" target="_blank" rel="noopener">네이버에서 후기 보기</a></div>
 </div>
 </div>
 </section>
 <section class="loc" id="location">
 <div class="wrap">
-<div class="head rv"><span class="en">Location</span><div><h2>찾아오시는 길</h2><p>네이버 지도에서 ‘브에르헤어 청북안중점’을 검색하면 길찾기로 바로 오실 수 있습니다.</p></div></div>
+<div class="head rv"><span class="en">Location</span><div><h2>오시는 길</h2><p>건물 주차장에 차를 세우고 3층으로 올라오시면 됩니다.</p></div></div>
 <div class="grid">
 <p class="addr rv">경기 평택시 청북읍 안청로 332<br>3층 301호<small>청북 홈플러스 익스프레스가 있는 건물 3층, 봉봉소아과 옆</small></p>
 <div class="rv" style="--d:.12s"><dl>
-<div><dt>여는 시간</dt><dd>매일 09:30–19:30<br>예약 가능 09:30~19:20</dd></div>
-<div><dt>주차</dt><dd>건물 주차장에 차를 세우실 수 있습니다.</dd></div>
+<div><dt>영업시간</dt><dd>매일 09:30–19:30<br>마지막 예약 19:20</dd></div>
+<div><dt>주차</dt><dd>건물 주차장 이용</dd></div>
 <div><dt>전화</dt><dd><a href="tel:050713874303">0507-1387-4303</a></dd></div>
 <div><dt>지번 주소</dt><dd>평택시 청북읍 옥길리 1162-1</dd></div>
 </dl>
@@ -814,8 +734,8 @@ dialog.pop::backdrop{background:rgba(20,19,17,.55)}
 </section>
 <section id="faq">
 <div class="wrap">
-<div class="head rv"><span class="en">Q&amp;A</span><div><h2>처음 오시는 분이 자주 묻는 것</h2></div></div>
-<div class="faq rv"><details><summary>매장은 어디에 있나요?</summary><p>경기 평택시 청북읍 안청로 332 3층 301호입니다. 청북 홈플러스 익스프레스가 있는 건물 3층, 봉봉소아과 옆에 있습니다.</p></details><details><summary>몇 시부터 몇 시까지 하나요?</summary><p>매일 09:30에 문을 열고 19:30에 닫습니다. 예약은 09:30부터 19:20까지 잡을 수 있습니다.</p></details><details><summary>주말에도 하나요?</summary><p>네이버 플레이스 기준으로 월요일부터 일요일까지 같은 시간(09:30~19:30)에 엽니다.</p></details><details><summary>내비게이션에는 어떤 주소를 넣나요?</summary><p>도로명 주소 경기 평택시 청북읍 안청로 332로 찾으시면 됩니다. 지번 주소는 평택시 청북읍 옥길리 1162-1입니다.</p></details><details><summary>차를 가지고 가도 되나요?</summary><p>네. 건물 주차장에 차를 세우실 수 있습니다. 매장은 같은 건물 3층입니다.</p></details><details><summary>예약은 어떻게 하나요?</summary><p>네이버 예약에서 디자이너와 날짜, 시간을 고르시면 됩니다. 전화(0507-1387-4303)로도 예약과 문의를 받습니다.</p></details><details><summary>전화번호가 0507로 시작하는데 맞나요?</summary><p>네. 0507-1387-4303은 네이버 플레이스 안심번호로, 매장으로 연결됩니다.</p></details><details><summary>디자이너를 지정할 수 있나요?</summary><p>네. 황하나 원장, 주아 점장, 보미 디자이너 가운데 원하는 분을 골라 네이버 예약을 하실 수 있습니다.</p></details><details><summary>레이어드컷은 어느 디자이너가 하나요?</summary><p>주아 점장이 네이버 예약에 ‘레이어드컷 최강자’로 소개되어 있습니다. 리프컷, 리프펌, 빌드펌(CS컬펌)도 주아 점장이 내세우는 시술입니다.</p></details><details><summary>곱슬머리가 고민이에요.</summary><p>보미 디자이너가 ‘엔젤링 매직의 신’으로 소개되어 있습니다. 곱슬을 차분하게 펴면서 뿌리 볼륨을 살리는 볼륨매직도 메뉴에 있습니다.</p></details><details><summary>많이 상한 머리도 맡길 수 있나요?</summary><p>황하나 원장이 ‘극손상모 회생전문가’로 소개되어 있습니다. 상한 모발을 관리하는 클리닉도 따로 받으실 수 있습니다.</p></details><details><summary>여성 시술은 어떤 것이 있나요?</summary><p>레이어드컷, 숏컷, 리프컷, 볼륨매직, 빌드펌, C컬펌, 레이어드펌이 있습니다. 시술마다 설명은 위 시술 메뉴에 적어 두었습니다.</p></details><details><summary>남성 커트와 펌도 하나요?</summary><p>네. 댄디컷, 남자리프컷, 리프펌, 가르마펌, 다운펌, 아이롱펌을 합니다.</p></details><details><summary>흰머리 염색도 하나요?</summary><p>네. 새치염색을 하고, 동물성 원료를 쓰지 않은 비건염색도 고르실 수 있습니다.</p></details><details><summary>두피나 탈모 관리도 받을 수 있나요?</summary><p>네. 두피케어와 탈모케어 메뉴가 있고, 매장 안에 두피 관리 기기를 둔 자리가 따로 있습니다.</p></details><details><summary>가격은 어디서 볼 수 있나요?</summary><p>시술별 가격은 네이버 플레이스에서 확인하실 수 있고, 전화(0507-1387-4303)로 물어보셔도 됩니다.</p></details><details><summary>후기에는 어떤 시술이 많이 나오나요?</summary><p>네이버 플레이스 방문자 리뷰(2026년 12월 15일 기준)에서는 리프컷이 91건으로 가장 많고, 리프펌 77건, 레이어드컷 44건 순입니다.</p></details><details><summary>블로그 후기도 있나요?</summary><p>네이버 블로그 리뷰가 51건 있습니다(2026년 12월 15일 기준). 네이버 플레이스 리뷰 탭에서 함께 보실 수 있습니다.</p></details><details><summary>인스타그램 이름이 ‘브에르헤어 청북점’인데 같은 곳인가요?</summary><p>네. 인스타그램 표시 이름은 ‘bver:브에르헤어 청북점’이고, 네이버 플레이스에 연결된 같은 매장 계정입니다.</p></details><details><summary>스타일 사진은 어디서 더 볼 수 있나요?</summary><p>인스타그램 @bverhair___0824에 매장에서 시술한 스타일 사진이 올라옵니다.</p></details></div>
+<div class="head rv"><span class="en">Q&amp;A</span><div><h2>자주 묻는 질문</h2></div></div>
+<div class="faq rv"><details><summary>매장 위치가 궁금해요.</summary><p>경기 평택시 청북읍 안청로 332 3층 301호입니다. 청북 홈플러스 익스프레스 건물 3층, 봉봉소아과 옆에 있습니다.</p></details><details><summary>차를 가지고 가도 되나요?</summary><p>네, 건물 주차장에 주차하시면 됩니다. 매장은 같은 건물 3층입니다.</p></details><details><summary>영업시간이 어떻게 되나요?</summary><p>매일 09:30부터 19:30까지 문을 열고, 마지막 예약은 19:20입니다.</p></details><details><summary>예약은 어떻게 하나요?</summary><p>네이버 예약에서 디자이너와 시간을 골라 예약하시면 됩니다. 전화(0507-1387-4303)로도 예약을 받습니다.</p></details><details><summary>디자이너를 골라서 예약할 수 있나요?</summary><p>네, 황하나 원장, 주아 점장, 보미 디자이너 가운데 원하시는 분을 골라 예약하실 수 있습니다.</p></details><details><summary>남자 머리도 하나요?</summary><p>네, 댄디컷, 남자리프컷, 리프펌, 가르마펌, 다운펌, 아이롱펌을 합니다.</p></details><details><summary>곱슬이 심한데 매직도 하나요?</summary><p>네, 볼륨매직을 합니다. 곱슬과 부스스함은 차분하게 펴고 뿌리 볼륨은 살려 드립니다.</p></details><details><summary>흰머리 염색도 하나요?</summary><p>네, 새치염색을 합니다. 동물성 원료 없는 비건염색도 고르실 수 있습니다.</p></details><details><summary>두피 관리도 받을 수 있나요?</summary><p>네, 두피케어와 탈모케어를 합니다. 매장 안에 두피 케어석이 따로 있습니다.</p></details><details><summary>가격은 어떻게 되나요?</summary><p>네이버 플레이스에서 확인하실 수 있고, 전화로 문의하셔도 안내해 드립니다.</p></details></div>
 </div>
 </section>
 </main>
